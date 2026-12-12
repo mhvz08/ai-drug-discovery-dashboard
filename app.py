@@ -66,4 +66,4 @@ if st.button("Predict Binding Affinity"):
 
 # Footer
 st.markdown("---")
-st.caption("Built with ❤️ by Shaik Mehveez Taheniyath | Powered by RDKit + Streamlit") this is the full code
+st.caption("Built with ❤️ by Shaik Mehveez Taheniyath | Powered by RDKit + Streamlit")
